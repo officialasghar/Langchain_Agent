@@ -32,7 +32,8 @@ Rules:
 """
 
 
-DB_URI = "postgresql://postgres:admin123@localhost:5432/agent_db?sslmode=disable"
+# DB_URI = "postgresql://postgres:admin123@localhost:5432/agent_db?sslmode=disable"
+DB_URI = "postgresql://neondb_owner:npg_5rmlPbQ3cNLd@ep-frosty-dust-ae61304e-pooler.c-2.us-east-2.aws.neon.tech/mydb?sslmode=require&channel_binding=require"
 
 
 
